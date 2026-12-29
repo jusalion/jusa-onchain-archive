@@ -44,3 +44,5 @@ Chapter 1 (`First Light`) holds an immutable **78 Hard Cap** (`1` `#000` Sanctua
 - Website: [https://jusalion.com](https://jusalion.com) (`Zero Discord` · `Zero unsolicited DM links`)
 - OpenSea Ch.1: [https://opensea.io/collection/jusa-first-light](https://opensea.io/collection/jusa-first-light) · Ch.0: [https://opensea.io/collection/jusalion](https://opensea.io/collection/jusalion)
 - Farcaster: [https://farcaster.xyz/jusalion](https://farcaster.xyz/jusalion) · X: [https://x.com/jusalion](https://x.com/jusalion) · Instagram: [https://www.instagram.com/jusalion/](https://www.instagram.com/jusalion/) · Threads: [https://www.threads.com/@jusalion](https://www.threads.com/@jusalion) · Pinterest: [https://www.pinterest.com/jusalion/](https://www.pinterest.com/jusalion/)
+- **Official Release (v1.0.0):** https://github.com/jusalion/jusa-onchain-archive/releases/tag/v1.0.0
+- **Technical Architecture Essay (SSTORE2 & ERC-721C v5):** https://dev.to/jusalion/how-78-deterministic-216x216-svgs-live-inside-30523-bytes-of-base-sstore2-bytecode-zero-ipfs-25il
